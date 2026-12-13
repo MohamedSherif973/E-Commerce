@@ -82,8 +82,8 @@ function AppliancesPage({ cartItems, onAddToCart, onOpenCart, onOpenProduct, onN
             className="flex items-center gap-2 text-2xl font-black tracking-tight text-slate-950"
             aria-label="العودة إلى الرئيسية"
           >
-            <span className="grid h-10 w-10 place-items-center rounded-xl bg-orange-500 text-lg text-white">س</span>
-            سوق<span className="-mr-2 text-orange-500">تك</span>
+            <span className="grid h-10 w-10 place-items-center rounded-xl bg-orange-500 text-lg text-white">ك</span>
+            <span>كارفور</span>
           </button>
 
           <div className="order-3 flex w-full items-center gap-2 overflow-hidden rounded-xl border border-slate-200 bg-slate-50 sm:w-auto sm:flex-1 sm:max-w-xl">

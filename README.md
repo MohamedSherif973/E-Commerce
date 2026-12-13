@@ -1,4 +1,4 @@
-# سوق تك
+# كارفور
 
 واجهة متجر إلكتروني عربية مبنية باستخدام React وVite، تعرض منتجات الإلكترونيات من [DummyJSON Products API](https://dummyjson.com/docs/products).
 

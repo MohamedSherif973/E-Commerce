@@ -2,9 +2,9 @@ function Header({ totalItems, search, onSearchChange, onOpenCart }) {
   return (
     <header className="sticky top-0 z-20 border-b border-slate-200/80 bg-white/75 backdrop-blur-xl">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4">
-        <a href="#" className="flex items-center gap-2 text-2xl font-black tracking-tight text-slate-950" aria-label="سوق تك - الرئيسية">
-          <span className="grid h-10 w-10 place-items-center rounded-xl bg-orange-500 text-lg text-white">س</span>
-          سوق<span className="-mr-2 text-orange-500">تك</span>
+        <a href="#" className="flex items-center gap-2 text-2xl font-black tracking-tight text-slate-950" aria-label="كارفور - الرئيسية">
+          <span className="grid h-10 w-10 place-items-center rounded-xl bg-orange-500 text-lg text-white">ك</span>
+          <span>كارفور</span>
         </a>
 
         <form

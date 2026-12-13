@@ -13,8 +13,8 @@ function ProductDetailPage({ product, cartItems, onAddToCart, onBack, onOpenCart
             onClick={onBack}
             className="flex items-center gap-2 text-2xl font-black tracking-tight text-slate-950"
           >
-            <span className="grid h-10 w-10 place-items-center rounded-xl bg-orange-500 text-lg text-white">س</span>
-            سوق<span className="-mr-2 text-orange-500">تك</span>
+            <span className="grid h-10 w-10 place-items-center rounded-xl bg-orange-500 text-lg text-white">ك</span>
+            <span>كارفور</span>
           </button>
 
           <nav className="flex items-center gap-5 text-sm font-semibold text-slate-600">

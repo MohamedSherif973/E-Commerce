@@ -317,7 +317,7 @@ function HomePage({ cartItems, onAddToCart, onRemoveFromCart, onUpdateQuantity, 
       <footer id="footer" className="bg-slate-950 text-slate-300">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:grid-cols-2 lg:grid-cols-3">
           <div>
-            <a href="#" className="text-2xl font-black text-white">سوق<span className="text-orange-500">تك</span></a>
+            <a href="#" className="text-2xl font-black text-white">كارفور</a>
             <p className="mt-3 max-w-sm text-sm leading-7 text-slate-400">اختيارات تقنية عملية وتجربة تسوق بسيطة تساعدك تلاقي اللي يناسبك.</p>
           </div>
           <div>
@@ -334,7 +334,7 @@ function HomePage({ cartItems, onAddToCart, onRemoveFromCart, onUpdateQuantity, 
             <a className="mt-2 inline-block text-sm font-bold text-orange-400 hover:text-orange-300" href="https://dummyjson.com/docs/products" target="_blank" rel="noreferrer">اعرف المزيد عن مصدر البيانات</a>
           </div>
         </div>
-        <div className="border-t border-white/10 py-4 text-center text-xs text-slate-500">© 2026 سوق تك. جميع الحقوق محفوظة.</div>
+        <div className="border-t border-white/10 py-4 text-center text-xs text-slate-500">© 2026 كارفور. جميع الحقوق محفوظة.</div>
       </footer>
 
       {showCart && (
